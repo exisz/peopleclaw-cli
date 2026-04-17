@@ -1,0 +1,50 @@
+{
+  "name": "peopleclaw",
+  "version": "0.1.0",
+  "description": "PeopleClaw CLI — Workflow engine for SMEs. Manage workflows, cases & human-in-the-loop steps from terminal or LLM agents.",
+  "type": "module",
+  "bin": {
+    "peopleclaw": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "dev": "tsup src/index.ts --format esm --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "workflow",
+    "automation",
+    "sme",
+    "human-in-the-loop",
+    "ai",
+    "cli",
+    "peopleclaw"
+  ],
+  "author": "Exis Zhang <gotexis@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/exisz/peopleclaw-cli.git"
+  },
+  "homepage": "https://github.com/exisz/peopleclaw-cli#readme",
+  "bugs": {
+    "url": "https://github.com/exisz/peopleclaw-cli/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "kleur": "^4.1.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2"
+  }
+}
